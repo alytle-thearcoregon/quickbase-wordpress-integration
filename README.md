@@ -3,6 +3,17 @@
 
 ---
 
+## Current Status
+
+> **Note:** This repository is in early development. Currently only documentation exists. The following files are planned but not yet included:
+> - `php/quickbase-events-integration.php` — PHP functions and shortcodes
+> - `css/quickbase-events.css` — Event page styling
+> - `docs/integration-overview.md` — Detailed workflow documentation
+>
+> Contributions are welcome!
+
+---
+
 ## Overview
 
 This repository provides an example implementation for organizations that manage their event or training catalog in **Quickbase** but need to display that data on a **WordPress** website.
@@ -21,20 +32,15 @@ This setup is designed to be **modular**, **extensible**, and easy for others to
 
 ## Project Structure
 
+```
 ├── php/
-
-│ └── quickbase-events-integration.php # Custom PHP integration functions & shortcodes
-
+│   └── quickbase-events-integration.php  # Custom PHP integration functions & shortcodes
 ├── css/
-
-│ └── quickbase-events.css # Styling for Event listings & detail pages
-
+│   └── quickbase-events.css              # Styling for Event listings & detail pages
 ├── docs/
-
-│ └── integration-overview.md # Written explanation of the full workflow
-
+│   └── integration-overview.md           # Written explanation of the full workflow
 └── README.md
-
+```
 
 *(Your directories may differ depending on how you organize your repo. This is a suggested structure.)*
 

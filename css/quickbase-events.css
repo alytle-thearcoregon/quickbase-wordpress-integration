@@ -1,0 +1,130 @@
+/**
+ * Quickbase → WordPress Events Integration
+ * Stylesheet for event listings and detail pages.
+ *
+ * @author  Alan Lytle <alytle@thearcoregon.org>
+ * @license MIT
+ */
+
+/* -----------------------------------------------------------------------
+   Event listing card
+   ----------------------------------------------------------------------- */
+.arc-event-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+    background: #fff;
+    transition: box-shadow 0.2s ease;
+}
+
+.arc-event-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.arc-event-card__title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.arc-event-card__meta {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 0.75rem;
+}
+
+.arc-event-card__cost {
+    display: inline-block;
+    font-weight: 600;
+    color: #1a6e3c;
+    background: #e9f5ef;
+    padding: 0.15rem 0.6rem;
+    border-radius: 3px;
+    font-size: 0.85rem;
+}
+
+/* -----------------------------------------------------------------------
+   Single event detail page
+   ----------------------------------------------------------------------- */
+.arc-event-detail__header {
+    margin-bottom: 2rem;
+}
+
+.arc-event-detail__datetime {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.arc-event-detail__description {
+    line-height: 1.75;
+    color: #333;
+}
+
+.arc-event-detail__description ul,
+.arc-event-detail__description ol {
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* -----------------------------------------------------------------------
+   Trainer cards
+   ----------------------------------------------------------------------- */
+.arc-trainer-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.arc-trainer-card:last-child {
+    border-bottom: none;
+}
+
+.arc-trainer-card__name {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.arc-trainer-card__bio {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* -----------------------------------------------------------------------
+   Registration button
+   ----------------------------------------------------------------------- */
+.arc-registration-button {
+    display: inline-block;
+    padding: 0.65rem 1.5rem;
+    background: #0073aa;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.2s ease;
+}
+
+.arc-registration-button:hover,
+.arc-registration-button:focus {
+    background: #005a87;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* -----------------------------------------------------------------------
+   Responsive
+   ----------------------------------------------------------------------- */
+@media (max-width: 768px) {
+    .arc-trainer-card {
+        flex-direction: column;
+    }
+
+    .arc-event-card {
+        padding: 1rem;
+    }
+}
